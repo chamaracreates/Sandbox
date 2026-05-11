@@ -1,0 +1,1 @@
+print(f"22 divided by 7 is: {22/7}")
