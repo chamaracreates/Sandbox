@@ -1,4 +1,4 @@
-first_word = "Sum is"
+first_word = "Sum is "
 second_word = "8"
 sentence = first_word + "" + second_word
 print(sentence)
