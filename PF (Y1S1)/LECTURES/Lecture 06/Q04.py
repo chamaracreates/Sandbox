@@ -3,7 +3,7 @@ units = int(input("\nEnter Number of Units: "))
 
 if units <= 30:
     total = units * 20
-else:
+else:    
     if units <= 60:
         total = (30 * 20) + ((units - 30) * 40)
     else:

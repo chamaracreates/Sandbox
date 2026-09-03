@@ -1,0 +1,16 @@
+#Finding whether a number is a prime number or not
+num = int(input("\nEnter the number: "))
+i = 2
+fact = 0
+
+while i <= num:
+    if num % i == 0:
+        fact = fact + 1
+
+    i = i + 1
+
+print("\nNumber of Factors: ",fact)
+if fact >= 2:
+    print(f"{num} is not a Prime Number\n")
+else:
+    print(f"{num} is a Prime Number\n")
